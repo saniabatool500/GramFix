@@ -1,0 +1,149 @@
+Incorrect,Actual,Predicted,BLEU
+"Because My brother was sleeping, so she ate food.","Because My brother was sleeping, she ate food.","because my brother was sleeping, she ate food.",1.0
+I take home last month.,I took home last month.,i took home last month.,1.0
+We are married with music.,We are married to music.,we are married to mathematics.,0.6687
+My friends go to the office last month.,My friends went to the office last month.,my friends went to the office last month.,1.0
+We come to the market last week.,We came to the market last week.,we came to the market last week.,1.0
+I bought a apple.,I bought an apple.,i bought an apple.,1.0
+They drink to the office last month.,They drank to the office last month.,they drank to the office last month.,1.0
+I take to the office last night.,I took to the office last night.,i took to the office last night.,1.0
+My friends buy to the office last week.,My friends bought to the office last week.,my friends bought to the office last week.,1.0
+He is listen music mathematics.,He is listen to music mathematics.,he is listen to music mathematics.,1.0
+They eat home last night.,They ate home last night.,they ate home last night.,1.0
+We are depend of English.,We are depend on English.,we are depend on english.,1.0
+She watch football.,She watches football.,she watches football.,0.5623
+I am good in English.,I am good at English.,i am good at english.,1.0
+We buy to the office yesterday.,We bought to the office yesterday.,we bought to the office yesterday.,1.0
+The students plays in the garden.,The students play in the garden.,the students play to the garden.,0.2541
+She play cricket.,She plays cricket.,she plays cricket.,0.5623
+She is listen music science.,She is listen to music science.,she is listen to music science.,1.0
+I write to school last week.,I wrote to school last week.,i wrote to school last week.,1.0
+I am afraid from English.,I am afraid of English.,i am afraid of english.,1.0
+They see to school last night.,They saw to school last night.,they saw to school last night.,1.0
+They come to the office last week.,They came to the office last week.,they came to the office last week.,1.0
+My friend bought a egg.,My friend bought an egg.,my friend bought an egg.,1.0
+They works in the garden.,They work in the garden.,they work in the garden.,1.0
+The students works to school.,The students work to school.,the students work to school.,1.0
+We works English.,We work English.,we work english.,0.5623
+I eat home last week.,I ate home last week.,i ate home last week.,1.0
+I see to the office last month.,I saw to the office last month.,i saw to the office last month.,1.0
+I write home last month.,I wrote home last month.,i wrote home last month.,1.0
+My father bought a owl.,My father bought an owl.,my father bought an owl.,1.0
+We write to the market last month.,We wrote to the market last month.,we wrote to the market last month.,1.0
+I am angry on mathematics.,I am angry with mathematics.,i am angry with mathematics.,1.0
+They buy to the office last night.,They bought to the office last night.,they bought to the office last night.,1.0
+My brother play English.,My brother plays English.,my brother plays english.,1.0
+I write to the market last night.,I wrote to the market last night.,i wrote to the market last night.,1.0
+We reads football.,We read football.,we read football.,0.5623
+He bought a apple.,He bought an apple.,he bought an apple.,1.0
+They write to school last night.,They wrote to school last night.,they wrote to school last night.,1.0
+You take to the office last night.,You took to the office last night.,you took to the office last night.,1.0
+They are believe on science.,They are believe in science.,they are believe in science.,1.0
+They plays in the garden.,They play in the garden.,they play in the garden.,1.0
+I see to school last week.,I saw to school last week.,i saw to school last week.,1.0
+We studies English.,We study English.,we study english.,0.5623
+My brother is married with English.,My brother is married to English.,my brother is married to english.,1.0
+My friends eat to the office yesterday.,My friends ate to the office yesterday.,my friends ate to the office yesterday.,1.0
+We reads cricket.,We read cricket.,we read cricket.,0.5623
+He eat cricket.,He eats cricket.,he eats cricket.,0.5623
+"Because I was tired, so we cancelled the match.","Because I was tired, we cancelled the match.","because i was tired, we finished our work.",0.517
+We see to school last week.,We saw to school last week.,we saw to school last week.,1.0
+She is believe on English.,She is believe in English.,she is believe in english.,1.0
+You come home yesterday.,You came home yesterday.,you came home yesterday.,1.0
+My friends watches books.,My friends watch books.,my friends watch books.,1.0
+My friends eats English.,My friends eat English.,my friends eat english.,1.0
+He work football.,He works football.,he works football.,0.5623
+My friends take to the office yesterday.,My friends took to the office yesterday.,my friends took to the office yesterday.,1.0
+You go home last night.,You went home last night.,you went home last night.,1.0
+"Because I was tired, so they called the teacher.","Because I was tired, they called the teacher.","because i was tired, they called the teacher.",1.0
+My brother go in the garden.,My brother goes in the garden.,my brother goes in the garden.,1.0
+My friends goes to school.,My friends go to school.,my friends go to school.,1.0
+We goes books.,We go books.,we go books.,0.5623
+She is married with music.,She is married to music.,she is married to music.,1.0
+We take to the office last night.,We took to the office last night.,we took to the office last night.,1.0
+She work football.,She works football.,she works football.,0.5623
+My friends write to the office last month.,My friends wrote to the office last month.,my friends wrote to the office last month.,1.0
+You drink home last month.,You drank home last month.,you drank home last month.,1.0
+My brother write English.,My brother writes English.,my brother writes english.,1.0
+She is believe on mathematics.,She is believe in mathematics.,she is believe in mathematics.,1.0
+My friends take to the market last week.,My friends took to the market last week.,my friends took to the market last week.,1.0
+He write football.,He writes football.,he writes football.,0.5623
+My brother work to school.,My brother works to school.,my brother works to school.,1.0
+They are wait since music.,They are wait for music.,they are wait for music.,1.0
+My friends go to school last month.,My friends went to school last month.,my friends went to school last month.,1.0
+We are good in music.,We are good at music.,we are good at music.,1.0
+You see to school last week.,You saw to school last week.,you saw to school last week.,1.0
+I see to the market yesterday.,I saw to the market yesterday.,i saw to the market yesterday.,1.0
+The teacher play English.,The teacher plays English.,the teacher plays english.,1.0
+I see to the office last week.,I saw to the office last week.,i saw to the office last week.,1.0
+They come home last week.,They came home last week.,they came home last week.,1.0
+My brother is depend of English.,My brother is depend on English.,my brother is depend on english.,1.0
+They studies English.,They study English.,they study english.,0.5623
+You drink to the office last night.,You drank to the office last night.,you drank to the office last night.,1.0
+We are believe on music.,We are believe in music.,we are believe in music.,1.0
+The teacher watch English.,The teacher watches English.,the teacher watches english.,1.0
+They see to the office yesterday.,They saw to the office yesterday.,they saw to the office yesterday.,1.0
+I go home last night.,I went home last night.,i went home last night.,1.0
+We take home last week.,We took home last week.,we took home last week.,1.0
+You see to the office yesterday.,You saw to the office yesterday.,you saw to the office yesterday.,1.0
+He bought a ice cream.,He bought an ice cream.,he bought an ice cream.,1.0
+My friends go to the market last month.,My friends went to the market last month.,my friends went to the market last month.,1.0
+I come to school yesterday.,I came to school yesterday.,i came to school yesterday.,1.0
+They works cricket.,They work cricket.,they work cricket.,0.5623
+"Because My brother was sleeping, so they missed the bus.","Because My brother was sleeping, they missed the bus.","because my brother was sleeping, they called the teacher.",0.6105
+My mother bought a owl.,My mother bought an owl.,my mother bought an owl.,1.0
+I go to the office last month.,I went to the office last month.,i went to the office last month.,1.0
+The teacher go English.,The teacher goes English.,the teacher goes english.,1.0
+She watch English.,She watches English.,she watches english.,0.5623
+My friends buy to school last week.,My friends bought to school last week.,my friends bought to school last week.,1.0
+My friends come to school yesterday.,My friends came to school yesterday.,my friends came to school yesterday.,1.0
+I go to the market last week.,I went to the market last week.,i went to the market last week.,1.0
+She is interested on science.,She is interested in science.,she is interested in science.,1.0
+My friends are listen music music.,My friends are listen to music music.,my friends are listen to music music.,1.0
+You drink to the market yesterday.,You drank to the market yesterday.,you drank to the market yesterday.,1.0
+My brother go books.,My brother goes books.,my brother goes books.,1.0
+"Because They were late, so he stayed home.","Because They were late, he stayed home.","because they were late, she ate food.",0.4111
+My brother is arrived to mathematics.,My brother is arrived at mathematics.,my brother is arrived at mathematics.,1.0
+The teacher go to school.,The teacher goes to school.,the teacher goes to school.,1.0
+The teacher play in the garden.,The teacher plays in the garden.,the teacher plays in the garden.,1.0
+We take to school last month.,We took to school last month.,we took to school last month.,1.0
+They watches to school.,They watch to school.,they watch to school.,1.0
+My mother bought a egg.,My mother bought an egg.,my mother bought an egg.,1.0
+The students eats cricket.,The students eat cricket.,the students eat cricket.,1.0
+He bought a umbrella.,He bought an umbrella.,he bought an engineer.,0.3976
+I take to the market yesterday.,I took to the market yesterday.,i took to the market yesterday.,1.0
+My brother play cricket.,My brother plays cricket.,my brother plays cricket.,1.0
+"Because I was tired, so they missed the bus.","Because I was tired, they missed the bus.","because i was tired, they called the teacher.",0.5411
+They buy home last week.,They bought home last week.,they bought home last week.,1.0
+You buy to the office last night.,You bought to the office last night.,you bought to the office last night.,1.0
+My friends buy home last night.,My friends bought home last night.,my friends bought home last night.,1.0
+They come home last night.,They came home last night.,they came home last night.,1.0
+She is wait since science.,She is wait for science.,she is wait for science.,1.0
+You see to the market last week.,You saw to the market last week.,you saw to the market last week.,1.0
+"Because We were busy, so we finished our work.","Because We were busy, we finished our work.","because we were busy, we cancelled the match.",0.517
+She is interested on English.,She is interested in English.,she is interested in english.,1.0
+They take to the market last night.,They took to the market last night.,they took to the market last night.,1.0
+He is interested on English.,He is interested in English.,he is interested in english.,1.0
+Him am going to school.,He am going to school.,i am going to school.,0.6687
+My friends eats football.,My friends eat football.,my friends eat football.,1.0
+They goes cricket.,They go cricket.,they go cricket.,0.5623
+We eat to the office last month.,We ate to the office last month.,we ate to the office last month.,1.0
+She is listen music English.,She is listen to music English.,she is listen to music english.,1.0
+They take home last night.,They took home last night.,they took home last night.,1.0
+We eat to the office yesterday.,We ate to the office yesterday.,we ate to the office yesterday.,1.0
+My friends are believe on science.,My friends are believe in science.,my friends are believe in science.,1.0
+They write to the office last night.,They wrote to the office last night.,they wrote to the office last night.,1.0
+My friends take to the market last month.,My friends took to the market last month.,my friends took to the market last month.,1.0
+They are wait since English.,They are wait for English.,they are wait for english.,1.0
+You write home last month.,You wrote home last month.,you wrote home last month.,1.0
+My friends drink to school last week.,My friends drank to school last week.,my friends drank to school last week.,1.0
+She bought a orange.,She bought an orange.,she bought an orange.,1.0
+We write home last month.,We wrote home last month.,we wrote home last month.,1.0
+He is wait since music.,He is wait for music.,he is wait for music.,1.0
+They buy to school yesterday.,They bought to school yesterday.,they bought to school yesterday.,1.0
+We writes English.,We write English.,we write english.,0.5623
+We take home last month.,We took home last month.,we took home last month.,1.0
+We come to school last month.,We came to school last month.,we came to school last month.,1.0
+My brother watch cricket.,My brother watches cricket.,my brother watches cricket.,1.0
+She is depend of mathematics.,She is depend on mathematics.,she is depend on mathematics.,1.0
+The students writes football.,The students write football.,the students write football.,1.0

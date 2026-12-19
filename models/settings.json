@@ -1,0 +1,7 @@
+{
+    "max_encoder_len": 10,
+    "max_decoder_len": 11,
+    "vocab_size": 142,
+    "embedding_size": 64,
+    "lstm_units": 128
+}
